@@ -1,0 +1,475 @@
+{
+  "intro": [
+    "Приглашаем вас в наш ресторан",
+    "«Свет в окне»",
+    "Здесь Вас ждёт особая атмосфера гармонии и уюта , вкуснейшие блюда и классный сервис",
+    "Наша команда готова порадовать вас разнообразными блюдами и напитками , мы организуем и проведем Ваш банкет",
+    "Ждём Вас в гости , чтоб окружить заботой и подарить свое тепло"
+  ],
+  "galleries": [
+    {
+      "title": "Блюда ресторана",
+      "photos": [
+        {
+          "image": "assets/featured-table.jpg",
+          "alt": "Сервировка с блюдами ресторана"
+        },
+        {
+          "image": "assets/featured-platter.jpg",
+          "alt": "Мясное ассорти"
+        },
+        {
+          "image": "assets/featured-shrimp.jpg",
+          "alt": "Креветки в панировке"
+        },
+        {
+          "image": "assets/featured-salad.jpg",
+          "alt": "Салат со свежими овощами"
+        },
+        {
+          "image": "assets/featured-pancakes.jpg",
+          "alt": "Оладьи с вареньем и сметаной"
+        },
+        {
+          "image": "assets/58501140.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": ""
+          }
+        },
+        {
+          "image": "assets/58501143.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58501146.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58501148.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58501150.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58501160.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58501164.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58501170.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58501171.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58501172.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58501176.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58510079.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58510180.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58510183.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559770.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        }
+      ],
+      "id": "food"
+    },
+    {
+      "title": "Наша атмосфера",
+      "photos": [
+        {
+          "image": "assets/featured-room.jpg",
+          "alt": "Фирменный медвежонок в номере"
+        },
+        {
+          "image": "assets/featured-fireplace.jpg",
+          "alt": "Фуршет у камина"
+        },
+        {
+          "image": "assets/58510116.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": ""
+          }
+        },
+        {
+          "image": "assets/58510125.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58510130.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58510134.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/58510141.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        }
+      ],
+      "id": "atmosphere"
+    },
+    {
+      "title": "Наш ресторан",
+      "photos": [
+        {
+          "image": "assets/featured-breakfast.jpg",
+          "alt": "Завтрак с сырниками в ресторане"
+        },
+        {
+          "image": "assets/69559838.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": ""
+          }
+        },
+        {
+          "image": "assets/69559843.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559846.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559848.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559852.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559862.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559865.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559870.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559872.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559875.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559880.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559885.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559895.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559898.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        },
+        {
+          "image": "assets/69559900.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": null
+          }
+        }
+      ],
+      "id": "restaurant"
+    },
+    {
+      "title": "Наши гости",
+      "photos": [
+        {
+          "image": "assets/69559791.jpg",
+          "title": "",
+          "caption": "",
+          "link": {
+            "title": "",
+            "type": "link",
+            "value": ""
+          }
+        }
+      ],
+      "id": "guests"
+    }
+  ],
+  "links": [
+    {
+      "type": "phone",
+      "thumb": {
+        "i": "tabler/phone-call",
+        "t": "i"
+      },
+      "title": "Позвонить нам",
+      "value": "+79147106474",
+      "design": {
+        "on": 0
+      },
+      "animation": "blink"
+    },
+    {
+      "title": "INSTAGRAM",
+      "value": "https://instagram.com/hotel.svetvokne?igshid=MmIzYWVlNDQ5Yg==",
+      "thumb": {
+        "t": "i",
+        "i": "icofont/instagram"
+      },
+      "design": {
+        "on": 0
+      }
+    },
+    {
+      "title": "ОСТАВИТЬ ОТЗЫВ",
+      "value": "https://yandex.ru/maps/org/gostinitsa_svet_v_okne/1565128944/",
+      "thumb": {
+        "t": "i",
+        "i": "icofont/pen-alt-1"
+      },
+      "design": {
+        "on": 0
+      }
+    },
+    {
+      "title": "Исходная страница Taplink",
+      "value": "https://taplink.cc/restoran_svet_v_okne"
+    },
+    {
+      "title": "Сделано на Taplink.ru",
+      "value": "https://taplink.ru/?utm_source=pages&utm_medium=restoran_svet_v_okne"
+    }
+  ],
+  "logo": "assets/a3f00a.jpg",
+  "hero": "assets/58501105.jpg",
+  "video": "https://youtu.be/QO_--fVWqCo"
+}
